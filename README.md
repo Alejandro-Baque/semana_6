@@ -28,9 +28,9 @@ restaurante_app/
 │
 ├── modelos/
 │   ├── __init__.py
+│   ├── bebida.py
 │   ├── platillo.py
-│   ├── producto.py
-│   └── bebida.py
+│   └── producto.py
 │
 ├── servicios/
 │   ├── __init__.py
